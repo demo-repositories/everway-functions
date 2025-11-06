@@ -1,6 +1,7 @@
 import {defineArrayMember, defineType, defineField} from 'sanity'
 import {DocumentIcon, TrashIcon} from '@sanity/icons'
 import React from 'react'
+import {PortableTextEditorPlugins} from '../../components/portable-text-plugins'
 
 /**
  * This is the schema definition for the rich text fields used for
@@ -180,4 +181,9 @@ export const blockContent = defineType({
       },
     }),
   ],
+  components: {
+    portableText: {
+      plugins: PortableTextEditorPlugins,
+    },
+  },
 })

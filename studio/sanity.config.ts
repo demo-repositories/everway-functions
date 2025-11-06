@@ -3,7 +3,7 @@
  * Learn more: https://www.sanity.io/docs/configuration
  */
 
-import {defineConfig, QUOTA_EXCLUDED_RELEASES_ENABLED} from 'sanity'
+import {defineConfig} from 'sanity'
 import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './src/schemaTypes'
@@ -49,7 +49,6 @@ function resolveHref(documentType?: string, slug?: string): string | undefined {
 export default defineConfig({
   name: 'default',
   title: 'Everway - (Sanity + Next.js Starter Template)',
-  [QUOTA_EXCLUDED_RELEASES_ENABLED]: true,  
 
   projectId,
   dataset,
