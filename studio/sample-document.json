@@ -1,0 +1,267 @@
+{
+  "_createdAt": "2025-09-26T18:32:52Z",
+  "_id": "26a5e192-8167-4b17-9862-0d727c0e79fe",
+  "_rev": "vXC5044Ki12DOAyM8bPqeH",
+  "_type": "post",
+  "_updatedAt": "2025-09-26T18:34:57Z",
+  "content": [
+    {
+      "_key": "3e02be6d5447",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "47648b651556",
+          "_type": "span",
+          "marks": [],
+          "text": "Enjoy the Outdoors"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "fcf5d25e33f9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "d901fd66cb77",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Go Hiking:"
+        },
+        {
+          "_key": "9d18806ac402",
+          "_type": "span",
+          "marks": [],
+          "text": " Explore local trails and enjoy the beauty of nature."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dd90a890bfc9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "0887788d0515",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Beach Day:"
+        },
+        {
+          "_key": "b678d10351f2",
+          "_type": "span",
+          "marks": [],
+          "text": " Spend a day at the beach swimming, sunbathing, and building sandcastles."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "c10b9fc63490",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "99ebce3e1f5a",
+          "_type": "span",
+          "marks": [],
+          "text": "Summer Activities"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "c8d5e3f6e8b2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ba720c920457",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Outdoor Concerts:"
+        },
+        {
+          "_key": "712787007e5a",
+          "_type": "span",
+          "marks": [],
+          "text": " Attend a local music festival or outdoor concert."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2c38d748120b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cfd76014f898",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Picnics in the Park:"
+        },
+        {
+          "_key": "0cd6a0bbb564",
+          "_type": "span",
+          "marks": [],
+          "text": " Pack a lunch and enjoy a meal in the park with friends or family."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "a624a2607368",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "266f2d12689b",
+          "_type": "span",
+          "marks": [],
+          "text": "Water Fun"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "3af6ce752e98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bc3037d5192a",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Kayaking or Canoeing:"
+        },
+        {
+          "_key": "6c96aff8f18b",
+          "_type": "span",
+          "marks": [],
+          "text": " Rent a kayak or canoe and paddle on a nearby lake or river."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "5420420541ed",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "a8f830c56de5",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Water Parks:"
+        },
+        {
+          "_key": "4f465e2737f6",
+          "_type": "span",
+          "marks": [],
+          "text": " Visit a water park for a day of slides and wave pools."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ceb3c718d6c9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "6e84b0128933",
+          "_type": "span",
+          "marks": [],
+          "text": "Evening Fun"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "7ff9c7bc15be",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ac0b7a70af1d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Stargazing:"
+        },
+        {
+          "_key": "0f9685b01147",
+          "_type": "span",
+          "marks": [],
+          "text": " Find a dark spot away from city lights and enjoy the night sky."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "fd4384b874d3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "dd1b519047e1",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Outdoor Movie Nights:"
+        },
+        {
+          "_key": "c0dec6ecc60e",
+          "_type": "span",
+          "marks": [],
+          "text": " Set up a projector in your backyard for a movie night under the stars."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "coverImage": {
+    "_type": "image",
+    "alt": "A vibrant summer scene with people enjoying the beach and outdoor activities."
+  },
+  "excerpt": "Discover exciting activities to enjoy during the summer months, from outdoor adventures to relaxing evenings under the stars.",
+  "slug": {
+    "_type": "slug",
+    "current": "fun-things-to-do-in-the-summer"
+  },
+  "title": "Fun Things to Do in the Summer"
+}

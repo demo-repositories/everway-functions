@@ -5,7 +5,7 @@
     "prebuild": "npm run typegen",
     "build": "next build",
     "predev": "npm run typegen",
-    "dev": "next dev --turbopack",
+    "dev": "next dev",
     "lint": "next lint",
     "start": "next start",
     "type-check": "tsc --noEmit",
@@ -14,6 +14,7 @@
   "dependencies": {
     "@sanity/client": "^7.9.0",
     "@sanity/image-url": "^1.1.0",
+    "@sanity/mutate": "^0.14.0",
     "@sanity/uuid": "^3.0.2",
     "@tailwindcss/postcss": "^4.1.12",
     "@tailwindcss/typography": "^0.5.16",

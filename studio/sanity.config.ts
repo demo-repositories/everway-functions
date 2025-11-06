@@ -3,7 +3,7 @@
  * Learn more: https://www.sanity.io/docs/configuration
  */
 
-import {defineConfig} from 'sanity'
+import {defineConfig, QUOTA_EXCLUDED_RELEASES_ENABLED} from 'sanity'
 import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './src/schemaTypes'
@@ -16,6 +16,7 @@ import {
   type DocumentLocation,
 } from 'sanity/presentation'
 import {assist} from '@sanity/assist'
+import { CustomHeader } from './src/components/custom-header'
 
 // Environment variables for project configuration
 const projectId = process.env.SANITY_STUDIO_PROJECT_ID || 'your-projectID'
@@ -47,12 +48,16 @@ function resolveHref(documentType?: string, slug?: string): string | undefined {
 // Main Sanity configuration
 export default defineConfig({
   name: 'default',
-  title: 'Sanity + Next.js Starter Template',
+  title: 'Everway - (Sanity + Next.js Starter Template)',
+  [QUOTA_EXCLUDED_RELEASES_ENABLED]: true,  
 
   projectId,
   dataset,
 
   plugins: [
+    structureTool({
+      structure, // Custom studio structure configuration, imported from ./src/structure.ts
+    }),
     // Presentation tool configuration for Visual Editing
     presentationTool({
       previewUrl: {
@@ -118,9 +123,11 @@ export default defineConfig({
           }),
         },
       },
-    }),
-    structureTool({
-      structure, // Custom studio structure configuration, imported from ./src/structure.ts
+      // components: {
+      //   unstable_header: {
+      //     component: CustomHeader
+      //   }
+      // }
     }),
     // Additional plugins for enhanced functionality
     unsplashImageAsset(),

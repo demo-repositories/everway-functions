@@ -1,4 +1,6 @@
 import {defineArrayMember, defineType, defineField} from 'sanity'
+import {DocumentIcon, TrashIcon} from '@sanity/icons'
+import React from 'react'
 
 /**
  * This is the schema definition for the rich text fields used for
@@ -90,6 +92,91 @@ export const blockContent = defineType({
             ],
           },
         ],
+      },
+    }),
+    defineArrayMember({
+      type: 'object',
+      name: 'pageBreak',
+      title: 'Page Break',
+      icon: DocumentIcon,
+      fields: [
+        defineField({
+          name: 'marker',
+          type: 'string',
+          title: 'Marker',
+          initialValue: 'page-break',
+          readOnly: true,
+          hidden: true,
+        }),
+      ],
+      preview: {
+        select: {},
+        prepare() {
+          return {
+            title: '',
+            media: () => (
+              <div
+                style={{
+                  width: '100%',
+                  height: '1px',
+                  backgroundColor: '#ccc',
+                  margin: '8px 0',
+                }}
+              />
+            ),
+          }
+        },
+      },
+      components: {
+        block: (props: any) => {
+          const {onRemove} = props
+          
+          return (
+            <div style={{display: 'flex', alignItems: 'center', gap: '8px', width: '100%'}}>
+              <div
+                style={{
+                  flex: 1,
+                  height: '1px',
+                  backgroundColor: '#ccc',
+                  margin: '8px 0',
+                }}
+              />
+              {onRemove && (
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    onRemove()
+                  }}
+                  style={{
+                    padding: '4px 8px',
+                    border: 'none',
+                    background: 'transparent',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    color: '#ef4444',
+                  }}
+                  title="Remove page break"
+                >
+                  <TrashIcon style={{width: '16px', height: '16px'}} />
+                </button>
+              )}
+            </div>
+          )
+        },
+        preview: (props: any) => {
+          return (
+            <div
+              style={{
+                width: '100%',
+                height: '1px',
+                backgroundColor: '#ccc',
+                margin: '8px 0',
+              }}
+            />
+          )
+        },
       },
     }),
   ],

@@ -74,6 +74,11 @@ export default function CustomPortableText({
         )
       },
     },
+    types: {
+      pageBreak: () => (
+        <div className="my-8 border-t border-gray-300 dark:border-gray-700 print:page-break-after-always" />
+      ),
+    },
     marks: {
       link: ({children, value: link}) => {
         return <ResolvedLink link={link}>{children}</ResolvedLink>
